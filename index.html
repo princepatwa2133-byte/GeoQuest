@@ -2,112 +2,265 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GeoQuest | Discover the World</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GeoQuest | Discover the World</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <nav class="navbar">
-        <div class="logo">🌍 GeoQuest</div>
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <div class="logo">🌍 GeoQuest</div>
 
-        <div class="nav-links">
-            <a href="#">Home</a>
-            <a href="#explore">Explore</a>
-            <a href="#features">Discover</a>
-        </div>
-
-        <a href="#explore" class="nav-btn">Start Exploring ↗</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#explore">Explore</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#leaderboard">Leaderboard</a>
     </nav>
+  </header>
 
-    <section class="hero">
 
-        <div class="hero-content">
-            <span class="tag">✦ YOUR WORLD, YOUR ADVENTURE</span>
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
 
-            <h1>
-                The World Is<br>
-                <span>Yours To Explore.</span>
-            </h1>
+    <div class="hero-content">
+      <p class="tagline">✦ YOUR WORLD, YOUR ADVENTURE</p>
 
-            <p>
-                Discover countries, explore cultures,
-                learn capitals and test your knowledge.
-                Every corner of Earth has a story.
-            </p>
+      <h1>The World Is<br>
+        Yours To Explore.
+      </h1>
 
-            <div class="hero-buttons">
-                <a href="#explore" class="primary-btn">
-                    Explore the World ↗
-                </a>
+      <p>
+        Discover countries, explore cultures,
+        learn capitals and test your knowledge.
+        Every corner of Earth has a story.
+      </p>
 
-                <a href="#features" class="secondary-btn">
-                    Take a Quiz ✦
-                </a>
-            </div>
+      <div class="hero-buttons">
+        <a href="#explore" class="btn primary">
+          Explore the World ↗
+        </a>
 
-            <div class="stats">
-                <div>
-                    <h2>195+</h2>
-                    <p>Countries</p>
-                </div>
+        <a href="#quiz" class="btn secondary">
+          Take a Quiz ✦
+        </a>
+      </div>
+    </div>
 
-                <div>
-                    <h2>7</h2>
-                    <p>Continents</p>
-                </div>
+    <div class="globe">
+      🌐
+    </div>
 
-                <div>
-                    <h2>∞</h2>
-                    <p>Discoveries</p>
-                </div>
-            </div>
-        </div>
+  </section>
 
-        <div class="hero-visual">
-            <div class="globe">🌐</div>
-            <div class="floating-card">
-                <span>📍 Featured destination</span>
-                <h3>Explore India</h3>
-                <p>Discover its incredible heritage.</p>
-            </div>
-        </div>
 
-    </section>
+  <!-- STATISTICS -->
+  <section class="stats">
+    <div>
+      <h2>195+</h2>
+      <p>Countries</p>
+    </div>
 
-    <section class="explore-section" id="explore">
-        <span class="tag">START YOUR JOURNEY</span>
-        <h2>Where will you go today?</h2>
-        <p>Our planet is full of fascinating places waiting to be discovered.</p>
+    <div>
+      <h2>7</h2>
+      <p>Continents</p>
+    </div>
 
-        <div class="feature-grid" id="features">
+    <div>
+      <h2>∞</h2>
+      <p>Discoveries</p>
+    </div>
+  </section>
 
-            <div class="feature-card">
-                <div class="feature-icon">🗺️</div>
-                <h3>Explore Countries</h3>
-                <p>Discover countries, capitals and locations around the globe.</p>
-            </div>
 
-            <div class="feature-card">
-                <div class="feature-icon">🏛️</div>
-                <h3>Discover Culture</h3>
-                <p>Learn about landmarks, traditions, food and history.</p>
-            </div>
+  <!-- FEATURED DESTINATION -->
+  <section class="featured">
+    <div>
+      <p>📍 Featured destination</p>
+      <h2>Explore India</h2>
+      <p>Discover its incredible heritage.</p>
+      <a href="#explore">START YOUR JOURNEY ↗</a>
+    </div>
+  </section>
 
-            <div class="feature-card">
-                <div class="feature-icon">🧠</div>
-                <h3>Challenge Yourself</h3>
-                <p>Test your geography knowledge with exciting quizzes.</p>
-            </div>
 
-        </div>
-    </section>
+  <!-- EXPLORE SECTION -->
+  <section class="explore-section" id="explore">
 
-    <footer>
-        <p>© 2026 GeoQuest | Explore. Learn. Discover.</p>
-    </footer>
+    <p class="tagline">DISCOVER SOMETHING NEW</p>
+    <h2>Where will you go today?</h2>
 
-    <script src="script.js"></script>
+    <p>
+      Our planet is full of fascinating places
+      waiting to be discovered.
+    </p>
+
+    <div class="feature-cards">
+
+      <div class="feature-card">
+        <span>🗺️</span>
+        <h3>Explore Countries</h3>
+        <p>
+          Discover countries, capitals and
+          locations around the globe.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <span>🏛️</span>
+        <h3>Discover Culture</h3>
+        <p>
+          Learn about landmarks, traditions,
+          food and history.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <span>🧠</span>
+        <h3>Challenge Yourself</h3>
+        <p>
+          Test your geography knowledge
+          with exciting quizzes.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- PLAYER REGISTRATION -->
+  <section class="player-section" id="player">
+
+    <p class="tagline">YOUR ADVENTURE STARTS HERE</p>
+    <h2>Become an Explorer 👤</h2>
+
+    <p>Choose a nickname to enter the GeoQuest world.</p>
+
+    <div class="player-form">
+      <input
+        type="text"
+        id="nickname"
+        placeholder="Enter your nickname"
+        maxlength="16"
+        autocomplete="off"
+      >
+
+      <button type="button" onclick="registerPlayer()">
+        Join GeoQuest ↗
+      </button>
+    </div>
+
+    <p id="player-message"></p>
+  </section>
+
+
+  <!-- QUIZ SECTION -->
+  <section class="quiz-section" id="quiz">
+
+    <p class="tagline">TEST YOUR KNOWLEDGE</p>
+    <h2>GeoQuest Challenge 🧠</h2>
+
+    <p>Choose your difficulty and begin your adventure.</p>
+
+    <div class="difficulty-cards">
+
+      <button class="difficulty-card" onclick="startQuiz('easy')">
+        <span>🌱</span>
+        <h3>Explorer</h3>
+        <p>Easy difficulty</p>
+        <small>10 points per correct answer</small>
+      </button>
+
+      <button class="difficulty-card" onclick="startQuiz('medium')">
+        <span>🧭</span>
+        <h3>Navigator</h3>
+        <p>Medium difficulty</p>
+        <small>20 points per correct answer</small>
+      </button>
+
+      <button class="difficulty-card" onclick="startQuiz('hard')">
+        <span>👑</span>
+        <h3>World Master</h3>
+        <p>Hard difficulty</p>
+        <small>30 points per correct answer</small>
+      </button>
+
+    </div>
+
+    <!-- QUIZ QUESTION APPEARS HERE -->
+    <div class="quiz-box" id="quiz-box">
+
+      <h3 id="question">
+        Ready to explore the world?
+      </h3>
+
+      <div id="answers"></div>
+
+      <p id="quiz-feedback"></p>
+
+      <p id="quiz-score">Score: 0</p>
+
+      <button
+        type="button"
+        id="next-question"
+        onclick="nextQuestion()"
+        hidden
+      >
+        Next Question →
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- LEADERBOARD -->
+  <section class="leaderboard" id="leaderboard">
+
+    <p class="tagline">THE BEST OF THE BEST</p>
+    <h2>🏆 Global Leaderboard</h2>
+
+    <p>
+      Explore. Compete. Earn points.
+      Climb to the top!
+    </p>
+
+    <div class="leaderboard-box">
+
+      <div class="leaderboard-heading">
+        <span>RANK & EXPLORER</span>
+        <span>POINTS</span>
+      </div>
+
+      <div id="leaderboard-list">
+        <p>Leaderboard will appear here.</p>
+      </div>
+
+    </div>
+
+    <p id="my-rank"></p>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <h2>🌍 GeoQuest</h2>
+
+    <p>
+      Explore. Learn. Discover.
+    </p>
+
+    <p>© 2026 GeoQuest | All rights reserved.</p>
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
+
 </body>
 </html>
+
