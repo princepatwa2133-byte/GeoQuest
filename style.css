@@ -1,3 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #081321;
+    color: white;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #0c1b2d;
+    border-bottom: 1px solid #20334a;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #54d6c5;
+}
+
+.nav-links a {
+    color: #bdcbd8;
+    text-decoration: none;
+    margin: 0 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #54d6c5;
+}
+
+.nav-btn, .primary-btn {
+    background: linear-gradient(135deg, #54d6c5, #36a9e1);
+    color: #071827;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 570px;
+    padding: 75px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    background:
+        radial-gradient(circle at 80% 40%, #123a50, transparent 35%),
+        #081321;
+}
+
+.hero-content {
+    max-width: 580px;
+}
+
+.tag {
+    color: #54d6c5;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 65px);
+    line-height: 1.12;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: #54d6c5;
+}
+
+.hero-content > p {
+    color: #a7b7c8;
+    line-height: 1.8;
+    max-width: 480px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.primary-btn, .secondary-btn {
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.primary-btn:hover, .secondary-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px #54d6c533;
+}
+
+.secondary-btn {
+    color: #54d6c5;
+    text-decoration: none;
+    padding: 12px 22px;
+    border: 1px solid #54d6c5;
+    border-radius: 10px;
+}
+
+.stats {
+    display: flex;
+    gap: 45px;
+    margin-top: 55px;
+}
+
+.stats h2 {
+    color: #54d6c5;
+    font-size: 27px;
+}
+
+.stats p {
+    color: #91a4b8;
+    margin-top: 6px;
+    font-size: 13px;
+}
+
+/* GLOBE VISUAL */
+
+.hero-visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 280px;
+    min-height: 320px;
+}
+
+.globe {
+    font-size: clamp(140px, 22vw, 230px);
+    filter: drop-shadow(0 0 35px #36a9e155);
+    animation: float 4s ease-in-out infinite;
+}
+
+.floating-card {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: #172c40;
+    border: 1px solid #31506a;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px #0005;
+}
+
+.floating-card span, .floating-card p {
+    color: #9eb2c5;
+    font-size: 12px;
+}
+
+.floating-card h3 {
+    color: #54d6c5;
+    margin: 10px 0;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+/* DISCOVER SECTION */
+
+.explore-section {
+    text-align: center;
+    padding: 80px 8%;
+    background: #0d1d30;
+}
+
+.explore-section h2 {
+    font-size: 35px;
+    margin: 18px 0;
+}
+
+.explore-section > p {
+    color: #9eb2c5;
+    line-height: 1.7;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 45px;
+}
+
+.feature-card {
+    background: #14283d;
+    padding: 30px 22px;
+    border: 1px solid #233c54;
+    border-radius: 16px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    border-color: #54d6c5;
+}
+
+.feature-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #9eb2c5;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: #8296aa;
+    font-size: 13px;
+    border-top: 1px solid #20334a;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 750px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links a {
+        margin: 0 8px;
+        font-size: 13px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 6%;
+    }
+
+    .hero-content > p {
+        margin: auto;
+    }
+
+    .hero-buttons, .stats {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        width: 100%;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+}
 
 /* =========================
    GEOQUEST QUIZ & LEADERBOARD
